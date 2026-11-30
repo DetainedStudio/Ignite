@@ -6,7 +6,7 @@ Ignite is a free game launcher for Windows. It brings your games from Steam, Epi
 
 ## Download
 
-**[⬇ Download Ignite Setup.exe](https://github.com/DetainedStudio/Ignite/releases/latest)**
+**[⬇ Download Ignite Setup.exe](https://github.com/DetainedStudio/Ignite/releases/latest/download/Ignite.Setup.exe)**
 
 Run the installer – Ignite installs for your Windows user (no administrator rights needed) and updates itself automatically.
 
