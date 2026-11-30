@@ -23,7 +23,7 @@ Requirements: Windows 10 or 11 (64-bit).
 - Big Picture mode for controllers
 - Collections, smart lists, quick search (Ctrl + K) and a random game picker
 - Wishlist with price alerts, save backups, themes and add-ons
-- German, English, Italian and more
+- 10 languages: English, German, Italian, French, Spanish, Portuguese, Polish, Dutch, Russian and Turkish
 
 ## Privacy
 
